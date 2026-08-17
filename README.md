@@ -197,6 +197,11 @@ Finally, evaluate real-world [policies](tests/aci/) used in Azure Container Inst
 $ regorus eval -b tests/aci -d tests/aci/data.json -i tests/aci/input.json data.policy.mount_overlay=x
 ```
 
+The `--bundle`/`-b` option accepts both bundle directories and OPA-style gzip-compressed tar
+archives. Bundle directories are scanned recursively. Rego modules and `data.json`, `data.yaml`,
+or `data.yml` documents are loaded; data documents in subdirectories are mounted at the
+corresponding path below `data`.
+
 ## Policy coverage
 
 Regorus allows determining which lines of a policy have been executed using the `coverage` feature (enabled by default).
