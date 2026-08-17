@@ -157,6 +157,7 @@ serde_yaml = "0.9.16"
 test-generator = "0.3.1"
 walkdir = "2.3.2"
 criterion = { version = "0.8" }
+flate2 = "1.1"
 
 num_cpus = "1.16"
 
